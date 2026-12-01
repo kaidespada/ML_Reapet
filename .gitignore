@@ -1,0 +1,12 @@
+@"
+*.gguf
+*.pt
+*.pth
+firsttry/results/
+firsttry/.cache/
+firsttry/.pytest_cache/
+__pycache__/
+*.pyc
+"@ | Out-File -Encoding utf8 .gitignore
+
+*.csv
